@@ -1,12 +1,14 @@
 # Superstore Profitability
 
+> **This study moved.** It now lives in [`whatchanged`](https://github.com/dbechrakis/whatchanged/tree/main/cases/superstore), with a new split by discount and a [new explorer](https://dbechrakis.github.io/whatchanged/explorer/). This repository stays as it was, with the group report and the earlier versions.
+
 [![Evidence checks](https://github.com/dbechrakis/superstore-shipping-region-analysis/actions/workflows/evidence.yml/badge.svg)](https://github.com/dbechrakis/superstore-shipping-region-analysis/actions/workflows/evidence.yml)
 
 **Why does the Central region earn about half the margin of the West?** A business case in SQL, Python and Power BI that splits the gap into parts that add up exactly, and tests the obvious suspect, shipping.
 
-**[Open the live Profitability Explorer](https://dbechrakis.github.io/superstore-shipping-region-analysis/)** · [SQL case](sql/README.md) · [Power BI](docs/power-bi-report.md) · [Method](docs/margin-driver-method.md)
+**[Open the live Profitability Explorer](https://dbechrakis.github.io/whatchanged/explorer/)** · [SQL case](sql/README.md) · [Power BI](docs/power-bi-report.md) · [Method](docs/margin-driver-method.md)
 
-[![The Profitability Explorer: sales, profit and margin with filters for year, region and category](docs/page.png)](https://dbechrakis.github.io/superstore-shipping-region-analysis/)
+[![The Profitability Explorer: sales, profit and margin with filters for year, region and category](docs/page.png)](https://dbechrakis.github.io/whatchanged/explorer/)
 
 ## The answer
 
@@ -30,7 +32,7 @@ Central's margin is **7.92%** against West's **14.94%**, a gap of **7.02 points*
 
 | Part | What it is |
 |---|---|
-| [Live explorer](https://dbechrakis.github.io/superstore-shipping-region-analysis/) | Filters by year, region and category, downloadable table |
+| [Live explorer](https://dbechrakis.github.io/whatchanged/explorer/) | Filters by year, region and category, downloadable table |
 | [SQL case](sql/README.md) | Six queries: reconciliation, window functions, cohorts, and repeat purchase (22.9% bought again within 90 days) |
 | [Margin-driver method](docs/margin-driver-method.md) | The decomposition, its checks and limits |
 | [Power BI dashboard](dashboard/Superstore_Sales.pbix) | DAX measures and a date table, with a [map of the report](docs/power-bi-report.md) |
